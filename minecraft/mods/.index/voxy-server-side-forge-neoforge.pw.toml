@@ -1,0 +1,18 @@
+filename = 'vss-0.3.5-neoforge-1.21.1.jar'
+name = 'Voxy Server Side Horizon'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'vss-0.3.5-neoforge-1.21.1.jar'
+
+[download]
+hash = 'f4fa439812752844c3e7e8d84cd3ef007b5fc58a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9080471
+project-id = 1591852

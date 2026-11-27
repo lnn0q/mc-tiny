@@ -58,7 +58,17 @@
     "net.mehvahdjukaar.moonlight.core.client.config.MoonlightConfigScreen": true,
     "com.chaosthedude.naturescompass.gui.NaturesCompassScreen": true,
     "com.minecraftserverzone.weaponmaster.gui.WeaponMasterScreen": true,
-    "net.mehvahdjukaar.moonlight.core.client.config.schema.SchemaEditScreen": true
+    "net.mehvahdjukaar.moonlight.core.client.config.schema.SchemaEditScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.IntroductionOnboardingScreen": true,
+    "net.minecraft.client.gui.screens.CreditsAndAttributionScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.SpeakerOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.MicOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.ActivationOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.PttOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.FinalOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.VoiceChatScreen": true,
+    "de.maxhenkel.voicechat.gui.group.JoinGroupScreen": true,
+    "de.maxhenkel.voicechat.gui.VoiceChatSettingsScreen": true
   },
   "hideBackground": {
     "mezz.jei.gui.recipes.RecipesGui": true,
