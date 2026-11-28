@@ -1,0 +1,18 @@
+filename = 'potion_blending-1.21.1-Neoforge-1.0.1.jar'
+name = 'Potion Combiner'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '2d089878dd83e597db209c2fc47bb1d52523db6f39249bbe51cfe4c20231df753fccb96d97821a21d3578622caeb89d51f3dab7245664d02f5382f48bfebc8b1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/gCV2e3CO/versions/3GqOkJFR/potion_blending-1.21.1-Neoforge-1.0.1.jar'
+
+[update.modrinth]
+mod-id = 'gCV2e3CO'
+version = '3GqOkJFR'

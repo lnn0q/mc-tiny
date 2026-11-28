@@ -6917,6 +6917,22 @@
     "maxWaterDepth": 267,
     "implosionChance": 0.05
   },
+  "create_integrated_farming:chicken_roost": {
+    "maxWaterDepth": 37,
+    "implosionChance": 0.43337092
+  },
+  "create_integrated_farming:fishing_net": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.39013878
+  },
+  "create_integrated_farming:roost": {
+    "maxWaterDepth": 37,
+    "implosionChance": 0.43337092
+  },
+  "create_integrated_farming:vacuum_harvester": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "create_jetpack:jetpack": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
@@ -6924,6 +6940,10 @@
   "create_jetpack:netherite_jetpack": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
+  },
+  "create_mobile_packages:bee_port": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
   },
   "create_new_age:advanced_energiser": {
     "maxWaterDepth": 56,
@@ -7193,6 +7213,14 @@
     "maxWaterDepth": 40,
     "implosionChance": 0.5344535
   },
+  "create_sa:brass_cube": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_sa:propeller_render_prop": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.31021047
+  },
   "create_submarine:arresting_hook": {
     "maxWaterDepth": 101,
     "implosionChance": 0.15540898
@@ -7428,6 +7456,270 @@
   "create_the_air_wars:x25ml": {
     "maxWaterDepth": 77,
     "implosionChance": 0.27459225
+  },
+  "create_things_and_misc:acacia_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:andesite_casing_trapdoor": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:bamboo_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:birch_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:blaze_ballon": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_brick_slab": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_brick_stairs": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_bricks": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_casing_trapdoor": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_speaker": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_sticky_launcher": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_tiles": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_tiles_slab": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:brass_tiles_stair": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:card_press": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:card_reader": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:card_reader_on": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:cherry_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:chorus_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:copper_casing_trapdoor": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:crimson_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:dark_oak_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:diluted_bonemeal": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "create_things_and_misc:green_sing": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:green_sing_1": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:green_sing_2": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:green_sing_3": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:green_sing_4": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:green_sing_5": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:green_sing_6": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:jaboticaba_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:jungle_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:mangrove_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:neon_tube_block": {
+    "maxWaterDepth": 50,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:oak_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:powdered_obsidian_block": {
+    "maxWaterDepth": 344,
+    "implosionChance": 0.05
+  },
+  "create_things_and_misc:ramboutan_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:redsing": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:redsing_1": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:redsing_2": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:slime": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "create_things_and_misc:speed_100": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:speed_25": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:speed_50": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:speed_75": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:sprinkler": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:sprinkleron": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:spruce_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:sticky_launcher": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:sturdy_sheet_block": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:sturdy_sheet_slab": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:sturdy_sheet_slab_stairs": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_buffer": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_2": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_3": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_4": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_5": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_yellow_1": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_yellow_2": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_yellow_3": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_yellow_4": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_sing_yellow_5": {
+    "maxWaterDepth": 76,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:train_stop": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31021047
+  },
+  "create_things_and_misc:warped_sail": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31021047
+  },
+  "create_tweaked_controllers:tweaked_lectern_controller": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
   },
   "createaddition:alternator": {
     "maxWaterDepth": 85,
@@ -12909,6 +13201,26 @@
     "maxWaterDepth": 223,
     "implosionChance": 0.05
   },
+  "creategoggles:chainmail_backtank": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "creategoggles:diamond_backtank": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "creategoggles:golden_backtank": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "creategoggles:iron_backtank": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "creategoggles:leather_backtank": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "createoreexcavation:drilling_machine": {
     "maxWaterDepth": 148,
     "implosionChance": 0.05
@@ -13910,6 +14222,10 @@
     "implosionChance": 0.34290898
   },
   "dndesires:yellow_bore_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "dynamicwaters:river_water": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
@@ -21029,6 +21345,10 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "potion_blending:potion_blending_stand": {
+    "maxWaterDepth": 35,
+    "implosionChance": 0.5344535
+  },
   "powergrid:acid": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
@@ -25985,6 +26305,74 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "ratatouille:bio_gas": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:cake_batter": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:cocoa_liquor": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:compost_residue_fluid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:compost_tea": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:compost_tower": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "ratatouille:egg_yolk": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:frozen_block": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.3264999
+  },
+  "ratatouille:irrigation_tower": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "ratatouille:mechanical_demolder": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "ratatouille:melon_juice_fluid": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:mince_meat": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "ratatouille:oven": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "ratatouille:oven_fan": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "ratatouille:spreader": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "ratatouille:squeeze_basin": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "ratatouille:thresher": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "sereneseasons:season_sensor": {
     "maxWaterDepth": 30,
     "implosionChance": 0.57176787
@@ -28236,5 +28624,9 @@
   "visualworkbench:minecraft/smithing_table": {
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
+  },
+  "wither_spawn_animation:no_w": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
   }
 }

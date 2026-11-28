@@ -52,6 +52,9 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "create_mobile_packages": {
+    "bee_port": true
+  },
   "jade_access": {
     "held_item": true,
     "sign": true,

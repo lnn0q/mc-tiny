@@ -68,7 +68,8 @@
     "de.maxhenkel.voicechat.gui.onboarding.FinalOnboardingScreen": true,
     "de.maxhenkel.voicechat.gui.VoiceChatScreen": true,
     "de.maxhenkel.voicechat.gui.group.JoinGroupScreen": true,
-    "de.maxhenkel.voicechat.gui.VoiceChatSettingsScreen": true
+    "de.maxhenkel.voicechat.gui.VoiceChatSettingsScreen": true,
+    "dev.obscuria.elixirum.client.screen.ElixirumScreen": true
   },
   "hideBackground": {
     "mezz.jei.gui.recipes.RecipesGui": true,
@@ -97,6 +98,8 @@
     "net.satisfy.vinery.client.gui.FermentationBarrelGui": true,
     "net.minecraft.client.gui.screens.social.SocialInteractionsScreen": true,
     "com.simibubi.create.content.equipment.blueprint.BlueprintScreen": true,
-    "brentmaas.buildguide.neoforge.screen.ScreenWrapper": true
+    "brentmaas.buildguide.neoforge.screen.ScreenWrapper": true,
+    "com.simibubi.create.content.contraptions.elevator.ElevatorContactScreen": true,
+    "dev.obscuria.elixirum.client.screen.ElixirumScreen": true
   }
 }

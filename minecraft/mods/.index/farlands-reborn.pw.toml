@@ -1,0 +1,21 @@
+filename = 'farlandsreborn-neoforge-2.0.0.jar'
+name = 'Farlands Reborn'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.0.0'
+
+[download]
+hash = '6b7f1ab80f1fbe2d55ba041c172b741e7815f4caec51374e9e82cd77d7b83fcb960070e3df302c03df687acb3d5662b102faaf69e1983efa7ab261b01bd67062'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Y2YGBPDD/versions/vuJKgLMn/farlandsreborn-neoforge-2.0.0.jar'
+
+[update.modrinth]
+mod-id = 'Y2YGBPDD'
+version = 'vuJKgLMn'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'

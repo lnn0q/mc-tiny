@@ -61,7 +61,7 @@
 	#[ATTRIBUTES, ARMOR, HELDITEMS, BLOCKBREAK, USEITEM, LADDER, STEAL, GUARDIAN, FLYING, TARGETVILLAGER, NEUTRALAGGRO]
 	#added here will disable that feature completely.
 	#E.g. ["GUARDIAN"] will disable the guardian feature
-	"Feature Blacklist" = ["USEITEM"]
+	"Feature Blacklist" = ["HELDITEMS", "BLOCKBREAK", "USEITEM", "LADDER", "STEAL", "GUARDIAN", "FLYING", "TARGETVILLAGER", "NEUTRALAGGRO"]
 	#Mods can override this now with a datapack! Check for the message 'Following entity overrides are loaded' in your logs to see any overrides
 	#Entities added here will be blacklisted from that feature. Usage:
 	#<entity registry name | namespace | #tag> followed by any of:
@@ -92,24 +92,24 @@
 	"Vanilla Max" = 250.0
 	#Should the power scale mods difficulty system be used instead of this ones. (Requires power scale mod)
 	#Allowed Values: OFF, ON, ADD
-	"Use Power Scale Mod" = "ON"
+	"Use Power Scale Mod" = "OFF"
 	#If true and playerEx is installed will use the level from playerEx as difficulty
 	#Allowed Values: OFF, ON, ADD
-	"Use Player EX Mod" = "ON"
+	"Use Player EX Mod" = "OFF"
 	#Scaling for playerEX integration
 	# Default: 1.0
 	# Range: 0.0 ~ 1.7976931348623157E308
 	"PlayerEX Scaling" = 1.0
 	#If true and LevelZ is installed will use the the total skill level from LevelZ as difficulty
 	#Allowed Values: OFF, ON, ADD
-	"Use LevelZ Mod" = "ON"
+	"Use LevelZ Mod" = "OFF"
 	#Scaling for LevelZ integration
 	# Default: 1.0
 	# Range: 0.0 ~ 1.7976931348623157E308
 	"LevelZ Scaling" = 1.0
 	#If true and RuneCraftory is installed will use the level from RuneCraftory as difficulty
 	#Allowed Values: OFF, ON, ADD
-	"Use RuneCraftory Mod" = "ON"
+	"Use RuneCraftory Mod" = "OFF"
 	#Scaling for RuneCraftory integration
 	# Default: 1.0
 	# Range: 0.0 ~ 1.7976931348623157E308
@@ -125,7 +125,7 @@
 	#Use the block breaking sound instead of a knocking sound
 	Sound = true
 	#(Expression): Chance for a mob to be able to break blocks
-	"Breaker Chance" = "0.3"
+	"Breaker Chance" = "0"
 	#Difficulty at which mobs are able to break blocks
 	# Default: 0.0
 	# Range: 0.0 ~ 1.7976931348623157E308
@@ -150,11 +150,11 @@
 	#Chance a breaker mob to ignore line of sight
 	# Default: 1.0
 	# Range: 0.0 ~ 1.0
-	"Breaker Sight Ignore" = 1.0
+	"Breaker Sight Ignore" = 0.0
 	#(Expression): The speed modifier for breaking blocks
 	"Breaking Speed Modifier" = "1"
 	#(Expression): Chance for a mob to be able to steal items from inventory blocks
-	"Stealer Chance" = "1"
+	"Stealer Chance" = "0"
 	#Difficulty at which mobs are able to steal items
 	# Default: 0.0
 	# Range: 0.0 ~ 1.7976931348623157E308
@@ -167,11 +167,11 @@
 	#Should mobs be able to break block entities? Evaluated before the break list
 	"Break BlockEntities" = true
 	#(Expression): Chance for neutral mobs to be aggressive
-	"Neutral Aggressive Chance" = "0.05"
+	"Neutral Aggressive Chance" = "0"
 	#(Expression): Chance for mobs to be able to summon an aquatic mount
-	"Guardian Chance" = "0.1"
+	"Guardian Chance" = "0"
 	#(Expression): Chance for mobs to be able to summon a flying mount
-	"Flying Chance" = "0.1"
+	"Flying Chance" = "0"
 	#Set this to true to allow tnt thrown by mobs to destroy blocks
 	"TNT Block Destruction" = false
 	#(Expression): Chance for a mob to ignore line of sight
@@ -214,12 +214,12 @@
 	#(Expression): Chance for an equipment to have a random armor trim
 	"Armor Trim Chance" = "0.05 + min(difficulty * 0.2 / 250, 0.2)"
 	#(Expression): Chance for a mob to have an item in its main hand
-	"Main Hand Item Chance" = "0.1 + min(difficulty * 0.3 / 250, 0.3)"
+	"Main Hand Item Chance" = "0"
 	#(Expression): Chance for a mob to have an item in its offhand
-	"Offhand Item Chance" = "0.1 + min(difficulty * 0.3 / 250, 0.3)"
+	"Offhand Item Chance" = "0"
 	#(Expression): Chance for a mob to drop its items
 	#This ONLY applies to equipment added through this mod!
-	"Drop Chance" = "0"
+	"Drop Chance" = "0.085"
 	#(Expression): Chance for an equipment piece to be enchanted
 	"Enchanting Chance" = "0.2 + min(difficulty * 0.6 / 250, 0.6)"
 	#Specify enchanting levels according to difficulty. <difficulty;expression>

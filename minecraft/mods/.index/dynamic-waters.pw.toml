@@ -1,0 +1,18 @@
+filename = 'dynamicwaters-14.0.0-neoforge-1.21.1.jar'
+name = 'Dynamic Waters: Realistic Flowing Rivers'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'dynamicwaters-14.0.0-neoforge+1.21.1.jar'
+
+[download]
+hash = 'fbfd7a9cdc81ba44a12043eadcfaef4ec50b4bca'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9689212
+project-id = 1505834
