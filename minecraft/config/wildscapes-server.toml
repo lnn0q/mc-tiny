@@ -1,0 +1,65 @@
+[illusionist_necklace]
+	#Seconds a mob can still see and target you after you hurt it while holding the necklace. 0 keeps the old behaviour where striking a mob never reveals you
+	# Default: 30
+	# Range: 0 ~ 3600
+	revealSeconds = 30
+	#Whether the necklace also hides you from mobs in the c:bosses tag
+	hidesFromBosses = false
+	#Whether mobs you are hidden from can't damage you at all
+	blocksDamage = true
+	#Teleport the player out of solid blocks when the necklace turns off inside a wall
+	wallEscape = true
+	#Ticks of use per point of durability lost
+	# Default: 20
+	# Range: 1 ~ 1200
+	drainTicks = 20
+	#Chance an illusioner drops the necklace on death
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	illusionerDropChance = 1.0
+
+[soul_harvest]
+	#How close a player with Bad Omen has to be to an idle Cauldron of Souls to start a harvest
+	# Default: 16
+	# Range: 1 ~ 64
+	triggerRange = 16
+	#Most raid mobs alive at once before the bonfires stop summoning
+	# Default: 15
+	# Range: 1 ~ 100
+	maxAlive = 15
+	#Health multiplier for empowered mobs
+	# Default: 2.0
+	# Range: 1.0 ~ 20.0
+	empoweredHealthMultiplier = 2.0
+	#Damage multiplier for empowered mobs
+	# Default: 2.0
+	# Range: 1.0 ~ 20.0
+	empoweredDamageMultiplier = 2.0
+
+[abomination]
+	# Default: 12.0
+	# Range: 0.0 ~ 1000.0
+	pounceDamage = 12.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	tongueDamage = 2.0
+
+[swamp]
+	#1 in N chance for an extra drowned spawn attempt in swamp water. 0 turns it off
+	# Default: 20
+	# Range: 0 ~ 10000
+	drownedRarity = 20
+	#1 in N chance for a small slime to spawn in swamps during the day. 0 turns it off
+	# Default: 100
+	# Range: 0 ~ 10000
+	daylightSlimeRarity = 100
+	#Small slimes find each other and merge into a bigger one
+	slimeMerging = true
+	#Seconds a small slime waits before looking for a partner
+	# Default: 30
+	# Range: 1 ~ 3600
+	slimeMergeDelay = 30
+	#Witches occasionally gather around a cauldron to chant
+	witchRituals = true
+	#Frogs drop frog legs
+	frogLegDrops = true

@@ -1,0 +1,21 @@
+filename = 'buildprint-neoforge-0.1.48+1.21.1.jar'
+name = 'BuildPrint - Schematics & Printer (Litematica Alternative)'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.1.48+1.21.1'
+
+[download]
+hash = '16c1659d63c880e3fa8e18504947e1ed74938692fcdfc0aece27d329e269e4f5b8936f50411354c3a0709fb310e9f13f60d903dce577f9623a405e715a81c075'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/pa8th8fX/versions/y6uvK6h6/buildprint-neoforge-0.1.48%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'pa8th8fX'
+version = 'y6uvK6h6'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vtsGVHan'
+type = 'OPTIONAL'

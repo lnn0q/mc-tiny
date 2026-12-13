@@ -69,7 +69,16 @@
     "de.maxhenkel.voicechat.gui.VoiceChatScreen": true,
     "de.maxhenkel.voicechat.gui.group.JoinGroupScreen": true,
     "de.maxhenkel.voicechat.gui.VoiceChatSettingsScreen": true,
-    "dev.obscuria.elixirum.client.screen.ElixirumScreen": true
+    "dev.obscuria.elixirum.client.screen.ElixirumScreen": true,
+    "net.fxnt.fxntstorage.container.StorageBoxScreen": true,
+    "com.voxelsprout.common.onboarding.OnboardingScreen": true,
+    "dev.jacaranda.mc.ui.JacarandaScreen": true,
+    "cx.rain.mc.nbtedit.gui.EditorScreen": true,
+    "betteradvancements.common.gui.BetterAdvancementsScreen": true,
+    "de.theidler.create_mobile_packages.blocks.bee_port.BeePortScreen": true,
+    "de.theidler.create_mobile_packages.items.portable_stock_ticker.PortableStockTickerScreen": true,
+    "de.theidler.create_mobile_packages.network_settings.NetworkSettingsScreen": true,
+    "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": true
   },
   "hideBackground": {
     "mezz.jei.gui.recipes.RecipesGui": true,
@@ -100,6 +109,12 @@
     "com.simibubi.create.content.equipment.blueprint.BlueprintScreen": true,
     "brentmaas.buildguide.neoforge.screen.ScreenWrapper": true,
     "com.simibubi.create.content.contraptions.elevator.ElevatorContactScreen": true,
-    "dev.obscuria.elixirum.client.screen.ElixirumScreen": true
+    "dev.obscuria.elixirum.client.screen.ElixirumScreen": true,
+    "net.fxnt.fxntstorage.container.StorageBoxScreen": true,
+    "com.voxelsprout.common.onboarding.OnboardingScreen": true,
+    "dev.jacaranda.mc.ui.JacarandaScreen": true,
+    "de.theidler.create_mobile_packages.blocks.bee_port.BeePortScreen": true,
+    "de.theidler.create_mobile_packages.items.portable_stock_ticker.PortableStockTickerScreen": true,
+    "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": true
   }
 }

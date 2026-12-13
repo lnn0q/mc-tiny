@@ -14905,6 +14905,182 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "fxntstorage:acacia_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:acacia_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:andesite_backpack": {
+    "maxWaterDepth": 93,
+    "implosionChance": 0.05
+  },
+  "fxntstorage:andesite_storage_box": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:backpack": {
+    "maxWaterDepth": 93,
+    "implosionChance": 0.05
+  },
+  "fxntstorage:bamboo_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:bamboo_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:birch_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:birch_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:brass_backpack": {
+    "maxWaterDepth": 93,
+    "implosionChance": 0.05
+  },
+  "fxntstorage:brass_storage_box": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "fxntstorage:cardboard_storage_box": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "fxntstorage:cherry_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:cherry_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:copper_backpack": {
+    "maxWaterDepth": 93,
+    "implosionChance": 0.05
+  },
+  "fxntstorage:copper_storage_box": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "fxntstorage:crimson_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:crimson_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:dark_oak_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:dark_oak_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:hardened_backpack": {
+    "maxWaterDepth": 93,
+    "implosionChance": 0.05
+  },
+  "fxntstorage:hardened_storage_box": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "fxntstorage:jungle_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:jungle_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:mangrove_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:mangrove_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:oak_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:oak_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:pale_oak_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:pale_oak_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:passer_block": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "fxntstorage:poplar_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:poplar_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:reserve_storage_box": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
+  "fxntstorage:smart_passer_block": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.43337092
+  },
+  "fxntstorage:spruce_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:spruce_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:storage_box": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "fxntstorage:storage_controller": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "fxntstorage:storage_interface": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "fxntstorage:storage_interface_filtered": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "fxntstorage:warped_simple_storage_box": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "fxntstorage:warped_storage_trim": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "fxntstorage:weathered_storage_box": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
   "handcrafted:acacia_bench": {
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
@@ -28037,6 +28213,10 @@
     "maxWaterDepth": 25,
     "implosionChance": 0.552969
   },
+  "suppsquared:wildscapes/item_shelf_cypress": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.552969
+  },
   "vinery:acacia_lattice": {
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
@@ -28624,6 +28804,458 @@
   "visualworkbench:minecraft/smithing_table": {
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
+  },
+  "wildscapes:black_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:black_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:black_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:black_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:blue_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:blue_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:blue_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:blue_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:bonfire": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "wildscapes:brown_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:brown_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:brown_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:brown_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:cauldron": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "wildscapes:cauldron_of_souls": {
+    "maxWaterDepth": 196,
+    "implosionChance": 0.05
+  },
+  "wildscapes:chiseled_black_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_blue_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_brown_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_cyan_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_gray_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_green_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_light_blue_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_light_gray_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_lime_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_magenta_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_orange_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_pink_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_purple_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_red_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_white_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:chiseled_yellow_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:cyan_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:cyan_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:cyan_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:cyan_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:cypress_button": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "wildscapes:cypress_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "wildscapes:cypress_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "wildscapes:cypress_fence_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "wildscapes:cypress_hanging_sign": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "wildscapes:cypress_leaves": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "wildscapes:cypress_log": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "wildscapes:cypress_planks": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "wildscapes:cypress_pressure_plate": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.5344535
+  },
+  "wildscapes:cypress_sapling": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:cypress_sign": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "wildscapes:cypress_slab": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "wildscapes:cypress_stairs": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "wildscapes:cypress_trapdoor": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "wildscapes:cypress_wall_hanging_sign": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.4806853
+  },
+  "wildscapes:cypress_wall_sign": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4806853
+  },
+  "wildscapes:cypress_wood": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "wildscapes:duckweed": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:gray_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:gray_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:gray_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:gray_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:green_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:green_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:green_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:green_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:hanging_moss": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:incendiary_fire": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:light_blue_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:light_blue_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:light_blue_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:light_blue_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:light_gray_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:light_gray_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:light_gray_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:light_gray_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:lime_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:lime_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:lime_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:lime_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:luminous_mushroom": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:magenta_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:magenta_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:magenta_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:magenta_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:moss_carpet": {
+    "maxWaterDepth": 17,
+    "implosionChance": 0.585469
+  },
+  "wildscapes:orange_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:orange_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:orange_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:orange_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:pink_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:pink_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:pink_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:pink_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:purple_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:purple_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:purple_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:purple_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:red_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:red_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:red_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:red_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:rushes": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:shelf_luminous_mushroom": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:short_rushes": {
+    "maxWaterDepth": 15,
+    "implosionChance": 0.6
+  },
+  "wildscapes:soul_bonfire": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "wildscapes:stripped_cypress_log": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "wildscapes:stripped_cypress_wood": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "wildscapes:summoning_bonfire": {
+    "maxWaterDepth": 196,
+    "implosionChance": 0.05
+  },
+  "wildscapes:white_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:white_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:white_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:white_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:yellow_mud_brick_slab": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:yellow_mud_brick_stairs": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:yellow_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "wildscapes:yellow_mud_bricks": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
   },
   "wither_spawn_animation:no_w": {
     "maxWaterDepth": 400,

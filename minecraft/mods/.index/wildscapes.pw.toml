@@ -1,0 +1,25 @@
+filename = 'wildscapes-neoforge-1.21.1-1.0.3.jar'
+name = 'Wildscapes'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'wildscapes-neoforge-1.21.1-1.0.3.jar'
+
+[download]
+hash = 'ec4e003f838202b1522aedd51b98893ee82c9195'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9732722
+project-id = 1756287
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1756391'
+type = 'REQUIRED'

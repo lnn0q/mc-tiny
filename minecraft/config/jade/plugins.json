@@ -90,5 +90,9 @@
   },
   "corpse": {
     "corpse": true
+  },
+  "fxntstorage": {
+    "backpack": true,
+    "oak_simple_storage_box": true
   }
 }

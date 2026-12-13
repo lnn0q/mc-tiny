@@ -1,0 +1,8 @@
+[visuals]
+	swampFog = true
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	swampFogStrength = 1.0
+	#Which models witches, illagers and slimes use. AUTO switches a mob back to its vanilla model and texture when a resource pack changes it, like Fresh Animations, unless the pack also animates the Wildscapes models. Needs a resource reload (F3+T)
+	#Allowed Values: AUTO, REDESIGNED, VANILLA
+	mobModels = "AUTO"

@@ -85,7 +85,7 @@ forceUpdateLandmarks = true
 	netherPortalLandmarks = true
 	# Whether to automatically add player death waypoints
 	# default: true
-	playerDeathWaypoints = true
+	playerDeathWaypoints = false
 	# Allows recording terrain and waypoints from map items by sneak+using them at a cartography table.
 	# Viable blocks configured via #surveyor:record_from_map
 	# default: true
