@@ -3797,6 +3797,54 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "bits_n_tracks:flanged_cogwheel": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:industrial_flanged_cogwheel": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:industrial_tiny_flanged_cogwheel": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:large_flanged_cogwheel": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:large_hidden_flanged_cogwheel": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "bits_n_tracks:large_industrial_flanged_cogwheel": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:medium_flanged_cogwheel": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:medium_hidden_flanged_cogwheel": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "bits_n_tracks:medium_industrial_flanged_cogwheel": {
+    "maxWaterDepth": 64,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:small_hidden_flanged_cogwheel": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "bits_n_tracks:tiny_flanged_cogwheel": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.39013878
+  },
+  "bits_n_tracks:tiny_hidden_flanged_cogwheel": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
   "bountiful:bountyboard": {
     "maxWaterDepth": 186,
     "implosionChance": 0.05
@@ -4156,6 +4204,818 @@
   "camping:wanderer_bag": {
     "maxWaterDepth": 15,
     "implosionChance": 0.6
+  },
+  "cbc_at:armor_piercing_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:armor_piercing_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:armor_piercing_shell_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:armor_piercing_shell_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:autocannon_muzzle_brake_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:autocannon_silencer_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:bronze_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_fume_extractor": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_heavy_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_heavy_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_heavy_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_heavy_autocannon_qfbreech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_heavy_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_heavy_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_rifled_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_rocket_pod_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_rocket_pod_rail": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_vert_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_vert_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_vert_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_vert_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:bronze_vert_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:built_up_nethersteel_rifled_barrel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:built_up_nethersteel_silencer": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:built_up_steel_rifled_barrel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:built_up_steel_silencer": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:cast_iron_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_fume_extractor": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_heavy_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_heavy_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_heavy_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_heavy_autocannon_qfbreech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_heavy_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_heavy_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_rifled_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_rocket_pod_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_rocket_pod_rail": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_vert_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_vert_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_vert_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_vert_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cast_iron_vert_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:cluster": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:cluster_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:cluster_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:creative_heavy_autocannon_ammo_box": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.4747237
+  },
+  "cbc_at:fluid_shell_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:fluid_shell_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:fume_extractor_cast_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:grapeshot_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:grapeshot_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:heavy_autocannon_ammo_box": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.4747237
+  },
+  "cbc_at:heavy_autocannon_barrel_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:heavy_autocannon_breech_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:heavy_autocannon_muzzle_brake_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:heavy_autocannon_qfbreech_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:heavy_autocannon_recoil_spring_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:heavy_autocannon_silencer_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:high_explosive_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:high_explosive_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:muzzle_brake_cast_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:nethersteel_fume_extractor": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:nethersteel_muzzle_brake": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:nethersteel_rifled_barrel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:nethersteel_silencer": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:rifled_barrel_cast_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:rocket_pod_breech_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:rocket_pod_rail_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:shrapnel_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:shrapnel_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:silencer_cast_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:smoke_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:smoke_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:solid_cartridge": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:solid_caseless": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "cbc_at:steel_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_fume_extractor": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:steel_heavy_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_heavy_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_heavy_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_heavy_autocannon_qfbreech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_heavy_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_heavy_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_muzzle_brake": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:steel_rifled_barrel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:steel_rocket_pod_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_rocket_pod_rail": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_silencer": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:steel_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_vert_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_vert_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_vert_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_vert_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:steel_vert_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:twin_autocannon_barrel_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:twin_autocannon_breech_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:twin_autocannon_muzzle_brake_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:twin_autocannon_recoil_spring_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:twin_autocannon_silencer_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:unbored_bronze_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_fume_extractor": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_heavy_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_heavy_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_heavy_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_heavy_autocannon_qfbreech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_heavy_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_heavy_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_rifled_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_rocket_pod_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_rocket_pod_rail": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_vert_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_vert_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_vert_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_vert_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_bronze_vert_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_fume_extractor": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_heavy_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_heavy_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_heavy_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_heavy_autocannon_qfbreech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_heavy_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_heavy_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_rifled_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_rocket_pod_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_rocket_pod_rail": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_vert_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_vert_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_vert_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_vert_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_cast_iron_vert_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_nethersteel_fume_extractor": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_nethersteel_muzzle_brake": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_nethersteel_rifled_barrel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_nethersteel_silencer": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_steel_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_fume_extractor": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_steel_heavy_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_heavy_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_heavy_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_heavy_autocannon_qfbreech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_heavy_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_heavy_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_muzzle_brake": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_steel_rifled_barrel": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_steel_rocket_pod_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_rocket_pod_rail": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_silencer": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "cbc_at:unbored_steel_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_vert_twin_autocannon_barrel": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_vert_twin_autocannon_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_vert_twin_autocannon_muzzle_brake": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_vert_twin_autocannon_recoil_spring": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:unbored_steel_vert_twin_autocannon_silencer": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:vert_twin_autocannon_barrel_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:vert_twin_autocannon_breech_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:vert_twin_autocannon_muzzle_brake_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:vert_twin_autocannon_recoil_spring_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:vert_twin_autocannon_silencer_mould": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "cbc_at:wrought_iron_medium_rocket_rail": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "cbc_at:wrought_iron_medium_rocket_rail_breech": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
   },
   "compactflap:analog_compact_flap_bearing": {
     "maxWaterDepth": 68,
@@ -7553,6 +8413,14 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "create_mechanical_extruder:mechanical_brass_extruder": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "create_mechanical_extruder:mechanical_extruder": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "create_mobile_packages:bee_port": {
     "maxWaterDepth": 41,
     "implosionChance": 0.39013878
@@ -7832,6 +8700,22 @@
   "create_sa:propeller_render_prop": {
     "maxWaterDepth": 30,
     "implosionChance": 0.31021047
+  },
+  "create_simulated_additions:ckb_redstone_computator": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "create_simulated_additions:ckbg_mid_drive_engine": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "create_simulated_additions:ckbgi_2_engine": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "create_simulated_additions:ckbgv_4_engine": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
   },
   "create_submarine:arresting_hook": {
     "maxWaterDepth": 101,
@@ -13701,6 +14585,194 @@
     "maxWaterDepth": 148,
     "implosionChance": 0.05
   },
+  "createpropulsion:advanced_tilt_adapter": {
+    "maxWaterDepth": 63,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:barred_platinum_casing": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:cable": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.40263876
+  },
+  "createpropulsion:cable_hub": {
+    "maxWaterDepth": 74,
+    "implosionChance": 0.32459226
+  },
+  "createpropulsion:cable_relay": {
+    "maxWaterDepth": 74,
+    "implosionChance": 0.32459226
+  },
+  "createpropulsion:copycat_wing": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:copycat_wing_12": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:copycat_wing_8": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:coral": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createpropulsion:coral_generator": {
+    "maxWaterDepth": 75,
+    "implosionChance": 0.28637058
+  },
+  "createpropulsion:creative_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:creative_vector_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:deepslate_platinum_ore": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.23637056
+  },
+  "createpropulsion:glass_platinum_pipe": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createpropulsion:hydrazine": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createpropulsion:hydropump": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:ion_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:lidar": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "createpropulsion:liquid_burner": {
+    "maxWaterDepth": 70,
+    "implosionChance": 0.35263878
+  },
+  "createpropulsion:liquid_vector_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:oxidizer": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createpropulsion:platinum_block": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:platinum_casing": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:platinum_fluid_tank": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:platinum_fluid_vessel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:platinum_ore": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createpropulsion:platinum_pipe": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createpropulsion:raw_platinum_block": {
+    "maxWaterDepth": 96,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:rcs_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:redstone_converter": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.6
+  },
+  "createpropulsion:redstone_transmission": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:reinforced_platinum_casing": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:single_rcs_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:solid_burner": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:solid_fuel_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:stirling_engine": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:striped_platinum_casing": {
+    "maxWaterDepth": 101,
+    "implosionChance": 0.15540898
+  },
+  "createpropulsion:symmetric_copycat_wing": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:symmetric_copycat_wing_12": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:symmetric_copycat_wing_8": {
+    "maxWaterDepth": 55,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:symmetric_wing": {
+    "maxWaterDepth": 60,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:tempered_wing": {
+    "maxWaterDepth": 60,
+    "implosionChance": 0.41513878
+  },
+  "createpropulsion:thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:tilt_adapter": {
+    "maxWaterDepth": 63,
+    "implosionChance": 0.36513877
+  },
+  "createpropulsion:turpentine": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createpropulsion:vector_thruster": {
+    "maxWaterDepth": 100,
+    "implosionChance": 0.16405621
+  },
+  "createpropulsion:wing": {
+    "maxWaterDepth": 60,
+    "implosionChance": 0.41513878
+  },
   "createsifter:brass_sifter": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
@@ -13724,6 +14796,18 @@
   "createsifter:sifter": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
+  },
+  "createtransmission:andesite_encased_transmission_chain": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.50122136
+  },
+  "createtransmission:brass_encased_transmission_chain": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.50122136
+  },
+  "createtransmission:transmission_chain": {
+    "maxWaterDepth": 27,
+    "implosionChance": 0.50122136
   },
   "creeperoverhaul:potted_tiny_cactus": {
     "maxWaterDepth": 25,
