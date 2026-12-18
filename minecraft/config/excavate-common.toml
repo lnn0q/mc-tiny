@@ -1,0 +1,16 @@
+#Crop Harvesting Settings
+[harvesting]
+	#When enabled, area-harvested crops are automatically replanted.
+	#Consumes one seed from the drops to replant. If no seed drops,
+	#the crop is not replanted.
+	autoReplant = true
+
+#Special Tool Interaction Settings
+[interactions]
+	#Allow hoes with Excavation to till dirtlike blocks in an area.
+	areaHoeTilling = true
+	#Allow shovels with Excavation to create dirt paths in an area.
+	areaShovelPathing = true
+	#Allow axes with Excavation to apply right-click area actions.
+	#This includes log stripping, copper scraping, and wax removal.
+	areaAxeActions = true

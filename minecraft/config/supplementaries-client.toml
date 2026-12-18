@@ -170,7 +170,7 @@
 	# Range: 1 ~ 255
 	tooltip_image_size = 80
 	#Wearing mob heads will apply post processing
-	mob_head_shaders = true
+	mob_head_shaders = false
 	#Sends your current chat when you die while typing
 	send_chat_on_death = true
 	#Makes enderman and spider heads use vanilla texture. Enable for texture pack support

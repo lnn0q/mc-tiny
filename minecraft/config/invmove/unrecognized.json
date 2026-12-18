@@ -78,7 +78,23 @@
     "de.theidler.create_mobile_packages.blocks.bee_port.BeePortScreen": true,
     "de.theidler.create_mobile_packages.items.portable_stock_ticker.PortableStockTickerScreen": true,
     "de.theidler.create_mobile_packages.network_settings.NetworkSettingsScreen": true,
-    "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": true
+    "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": true,
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true,
+    "com.userofbricks.expanded_combat.client.renderer.gui.screen.inventory.ShieldSmithingTableScreen": true,
+    "icy.lib.client.book.BookScreen": true,
+    "com.terraformersmc.mod_menu.gui.ModsScreen": true,
+    "net.createmod.catnip.config.ui.BaseConfigScreen": true,
+    "net.createmod.catnip.config.ui.SubMenuConfigScreen": true,
+    "net.createmod.catnip.gui.ConfirmationScreen": true,
+    "io.ejekta.bountiful.client.BoardScreen": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.CannonScreen": true,
+    "net.l12.aerocompact.client.JoystickScreen": true,
+    "net.l12.aerocompact.client.ControlSurfaceScreen": true,
+    "dev.obscuria.accents.client.screen.SewingScreen": true,
+    "com.railwayteam.railways.content.bogey_menu.BogeyMenuScreen": true,
+    "com.simibubi.create.content.trains.station.StationScreen": true,
+    "com.simibubi.create.content.trains.station.AssemblyScreen": true,
+    "org.anti_ad.mc.common.gui.screen.ConfigScreenBase": true
   },
   "hideBackground": {
     "mezz.jei.gui.recipes.RecipesGui": true,
@@ -115,6 +131,16 @@
     "dev.jacaranda.mc.ui.JacarandaScreen": true,
     "de.theidler.create_mobile_packages.blocks.bee_port.BeePortScreen": true,
     "de.theidler.create_mobile_packages.items.portable_stock_ticker.PortableStockTickerScreen": true,
-    "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": true
+    "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": true,
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true,
+    "com.userofbricks.expanded_combat.client.renderer.gui.screen.inventory.ShieldSmithingTableScreen": true,
+    "io.ejekta.bountiful.client.BoardScreen": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.CannonScreen": true,
+    "net.l12.aerocompact.client.JoystickScreen": true,
+    "net.l12.aerocompact.client.ControlSurfaceScreen": true,
+    "dev.obscuria.accents.client.screen.SewingScreen": true,
+    "com.railwayteam.railways.content.bogey_menu.BogeyMenuScreen": true,
+    "com.simibubi.create.content.trains.station.StationScreen": true,
+    "com.simibubi.create.content.trains.station.AssemblyScreen": true
   }
 }

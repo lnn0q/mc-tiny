@@ -1,0 +1,5 @@
+#Visual Settings
+[visual]
+	#Show per-block outlines for the area that will be affected.
+	#Disable if you find the overlay distracting.
+	showHighlight = true

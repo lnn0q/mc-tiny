@@ -2,7 +2,7 @@
   "enabled": true,
   "enable_rendering": true,
   "ingest_enabled": true,
-  "section_render_distance": 17.5,
+  "section_render_distance": 6.0,
   "service_threads": 3,
   "sub_division_size": 79.225784,
   "use_environmental_fog": false,
