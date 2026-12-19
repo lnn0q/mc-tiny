@@ -95,7 +95,8 @@
     "com.simibubi.create.content.trains.station.StationScreen": true,
     "com.simibubi.create.content.trains.station.AssemblyScreen": true,
     "org.anti_ad.mc.common.gui.screen.ConfigScreenBase": true,
-    "net.l12.aerocompact.client.SteeringColumnScreen": true
+    "net.l12.aerocompact.client.SteeringColumnScreen": true,
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true
   },
   "hideBackground": {
     "mezz.jei.gui.recipes.RecipesGui": true,
@@ -143,6 +144,7 @@
     "com.railwayteam.railways.content.bogey_menu.BogeyMenuScreen": true,
     "com.simibubi.create.content.trains.station.StationScreen": true,
     "com.simibubi.create.content.trains.station.AssemblyScreen": true,
-    "net.l12.aerocompact.client.SteeringColumnScreen": true
+    "net.l12.aerocompact.client.SteeringColumnScreen": true,
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true
   }
 }

@@ -1,0 +1,396 @@
+{
+	autofocus_id: "5461F9F4E4ECC010"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "deep_seas"
+	group: "408D0BD6C358F867"
+	icon: {
+		id: "create_high_seas:seaglide"
+	}
+	id: "6DFAE0EC8BE6B3E0"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "399D7FC7DAB158CB"
+			tasks: [{
+				id: "3FCD1DDDA16152AC"
+				item: { count: 1, id: "create_submarine:copper_pressurizer" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["111FD898528ECCCE"]
+			id: "164C8EC1BF603C9B"
+			tasks: [{
+				id: "66A2129DEFEFD605"
+				item: { count: 1, id: "create_submarine:floater" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5601A904C9704DB6"]
+			id: "111FD898528ECCCE"
+			tasks: [{
+				id: "75236C84B026DAE9"
+				item: { count: 1, id: "create_submarine:phycological_membrane" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["568131A35D501C97"]
+			id: "14C41452C7259BC8"
+			tasks: [{
+				id: "3D19108D933C6DE2"
+				item: { count: 1, id: "create_submarine:oxygen_bucket" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "4008C999C73A443F"
+			tasks: [{
+				id: "4446C93EEB681ED1"
+				item: { count: 1, id: "create_submarine:steel_cable" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "6A6D50094E012DDA"
+			tasks: [{
+				id: "07CD187DAD6479DC"
+				item: { count: 1, id: "create_submarine:pulley" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "3D66BCAA0B5CBE9A"
+			tasks: [{
+				id: "72893F3312F43CE3"
+				item: { count: 1, id: "create_submarine:underwater_mine" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "3D6D208E3BA67847"
+			tasks: [{
+				id: "2A8FB43DC302EB50"
+				item: { count: 1, id: "create_submarine:submarine_propeller" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "206DECF517B38789"
+			tasks: [{
+				id: "1D40A663BF046E21"
+				item: { count: 1, id: "create_submarine:command_sub" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "45CE3717254FEE5C"
+			tasks: [{
+				id: "2BD3859C9428AD1A"
+				item: { count: 1, id: "create_submarine:arresting_hook" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "4ADE1C65562EAB86"
+			tasks: [{
+				id: "4DCC2C7AC534EB65"
+				item: { count: 1, id: "create_submarine:pump_controller" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "7F8ACF518FBE3B7D"
+			tasks: [{
+				id: "086A921D5657FCD1"
+				item: { count: 1, id: "create_submarine:industrial_alarm" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "47FDCE0BF02E7DCC"
+			tasks: [{
+				id: "01A2370D248FA7A0"
+				item: { count: 1, id: "create_submarine:sonar" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "1CDB61F433E4B3B8"
+			tasks: [{
+				id: "43CD7A695C8F3D6B"
+				item: { count: 1, id: "create_submarine:iron_pressurizer" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "19CB7A087C24B09A"
+			tasks: [{
+				id: "2588F0B545B74537"
+				item: { count: 1, id: "create_submarine:water_thruster" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "1286BB038AAADA20"
+			tasks: [{
+				id: "775EDA89280D1783"
+				item: { count: 1, id: "create_submarine:oxygene_diffuser" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "568131A35D501C97"
+			tasks: [{
+				id: "3C8F02972A751B5F"
+				item: { count: 1, id: "create_submarine:electrolyzer" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "328D317F37CCBD91"
+			tasks: [{
+				id: "1A1C875847D015F9"
+				item: { count: 1, id: "create_submarine:ballast_vent" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "1C5D9860BE053E81"
+			tasks: [{
+				id: "4C570D8CE3740313"
+				item: { count: 1, id: "create_submarine:ballast_tank" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "05E7A5FEE8F9A243"
+			tasks: [{
+				id: "2BB7EC4568FA062B"
+				item: { count: 1, id: "create_submarine:barometer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "create_high_seas:seaglide"
+			}
+			id: "5461F9F4E4ECC010"
+			size: 2.0d
+			tasks: [{
+				id: "61C3BF370A460C74"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "7B72AF1FFC86706C"
+			size: 1.5d
+			tasks: [
+				{
+					count: 20L
+					id: "68DD6FE601280760"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "03EFEEE00243DB0C"
+					item: { count: 1, id: "create:propeller" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "77C6A5A9BCC8FA6C"
+					item: { count: 1, id: "create:transmitter" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "53F0FFB3CD869E3B"
+			size: 1.5d
+			tasks: [
+				{
+					count: 20L
+					id: "1C0CD4F855C8657D"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3060C6C7C15E698D"
+					item: { count: 1, id: "create:industrial_iron_block" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "5601A904C9704DB6"
+			tasks: [{
+				id: "6FB28179DC6C0FCE"
+				item: { count: 1, id: "minecraft:kelp" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6223E9003438A8BC"]
+			id: "62FB04945BC4378A"
+			tasks: [{
+				id: "4250DDB3C2E5E487"
+				item: { count: 1, id: "create_high_seas:white_sail" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "2CAF0F3808E060D7"
+			tasks: [{
+				id: "2ADA9F6389ED4F2C"
+				item: { count: 1, id: "create_high_seas:seaglide" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["62FB04945BC4378A"]
+			id: "517270AC2E2ADA48"
+			tasks: [{
+				id: "03E1397DF76D0386"
+				item: { count: 1, id: "create_high_seas:rudder" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["69168E7AFBE372B1"]
+			id: "0F5E86B547B48867"
+			tasks: [{
+				id: "4D9454A4D9ED3E45"
+				item: { count: 1, id: "create_high_seas:buoy" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "36DBAC5A372A36C0"
+			tasks: [{
+				id: "13079A21FB881CB1"
+				item: { count: 1, id: "create_high_seas:boat_engine" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "2994E034288648F3"
+			tasks: [{
+				id: "0B9245F4BC57AA64"
+				item: { count: 1, id: "create_high_seas:wind_vane" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "69168E7AFBE372B1"
+			tasks: [{
+				id: "13D8DF201DEC9C9A"
+				item: { count: 1, id: "minecraft:white_wool" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["69168E7AFBE372B1"]
+			id: "6223E9003438A8BC"
+			tasks: [{
+				id: "12609096F861C66C"
+				item: { count: 1, id: "create:white_sail" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+	]
+}
