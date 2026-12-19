@@ -1,0 +1,25 @@
+filename = 'sta-0.7.1.jar'
+name = 'Create: Split the Atom'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'sta-0.7.1.jar'
+
+[download]
+hash = '06f9c298b34c38c1b6d8c2efe9427d4a77ca3b1b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10309927
+project-id = 1858816
+
+[[x-prismlauncher-dependencies]]
+addonId = '1867567'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
